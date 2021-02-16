@@ -1,0 +1,1 @@
+Address bar Qt widget with breadcrumb navigation.
