@@ -4,3 +4,4 @@
 
 ### Todo
 * Pin paths to root button menu
+* Back button / history
