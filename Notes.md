@@ -7,3 +7,4 @@
 ### Todo
 * Pin paths to root button menu
 * Back button / history
+* Do not recreate breadcrumbs when going to upper level
