@@ -7,3 +7,4 @@
 * Back button / history
 * Do not recreate breadcrumbs when going to upper level
 * Refactor: MenuListView.last_index is not needed anymore?
+* Drag&drop path to/from the widget
